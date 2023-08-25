@@ -16,5 +16,8 @@ Aplicativo voltado para área da saúde.
 
 Possui o objetivo de diminuir as filas de esperas em hospitais, além de otimizar os serviços na área da saúde, agendando vacinas e informando as proximas em pequenos clicks.
 
+## Iteração 1
+ - 
+
 ## Público Alvo
 Nosso Objetivo será toda a população, desde gestantes, recem-nascidos, crianças, adultos e idosos.
