@@ -17,9 +17,10 @@ Aplicativo voltado para área da saúde.
 Possui o objetivo de diminuir as filas de esperas em hospitais, além de otimizar os serviços na área da saúde, agendando vacinas e informando as proximas em pequenos clicks.
 
 ## Público Alvo
-Nosso Objetivo será toda a população, desde gestantes, recem-nascidos, crianças, adultos e idosos.
+Nosso Objetivo será toda a população, desde gestantes, recém-nascidos, crianças, adultos e idosos.
 
 ## Iteração 1
+ - [Apresentação](https://github.com/alerrandrojanio/vaccinaap/wiki/Apresentação)
  - [Equipe e Stakeholders](https://github.com/alerrandrojanio/vaccinaap/wiki/Equipe-e-Stakeholders)
  - [Cronograma de Iterações](https://github.com/alerrandrojanio/vaccinaap/wiki/Cronograma-de-Iterações)
  - [Visão de negócio](https://github.com/alerrandrojanio/vaccinaap/wiki/Visão-de-Negócio)
