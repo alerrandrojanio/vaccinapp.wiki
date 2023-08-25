@@ -20,6 +20,19 @@ Possui o objetivo de diminuir as filas de esperas em hospitais, além de otimiza
 Nosso Objetivo será toda a população, desde gestantes, recem-nascidos, crianças, adultos e idosos.
 
 ## Iteração 1
- - [Visão de negócio](https://github.com/alerrandrojanio/vaccinaap/wiki/Visão-de-negócio)
-
+ - [Equipe e Stakeholders](https://github.com/alerrandrojanio/vaccinaap/wiki/Equipe-e-Stakeholders)
+ - [Cronograma de Iterações](https://github.com/alerrandrojanio/vaccinaap/wiki/Cronograma-de-Iterações)
+ - [Visão de negócio](https://github.com/alerrandrojanio/vaccinaap/wiki/Visão-de-Negócio)
+ - [Glossário](https://github.com/alerrandrojanio/vaccinaap/wiki/Glossário)
+ - [Lista de Riscos](https://github.com/alerrandrojanio/vaccinaap/wiki/Lista-de-Riscos)
+ - [Casos de Uso](https://github.com/alerrandrojanio/vaccinaap/wiki/Casos-de-Uso)
+ - [Diagrama de Casos de uso](https://github.com/alerrandrojanio/vaccinaap/wiki/Diagrama-de-Casos-de-uso)
+ - [Protótipos de Interface](https://github.com/alerrandrojanio/vaccinaap/wiki/Protótipos-de-Interface)
+ - [Especificação Suplementar](https://github.com/alerrandrojanio/vaccinaap/wiki/Especificação-Suplementar)
+ - [Regras de Domínio](https://github.com/alerrandrojanio/vaccinaap/wiki/Regras-de-Domínio)
+ - [Lista de Categorias](https://github.com/alerrandrojanio/vaccinaap/wiki/Lista-de-Categorias)
+ - [Modelo de Domínio](https://github.com/alerrandrojanio/vaccinaap/wiki/Modelo-de-Domínio)
+ - [Diagramas de Sequência](https://github.com/alerrandrojanio/vaccinaap/wiki/Diagramas-de-Sequência)
+ - [Contratos de Operação](https://github.com/alerrandrojanio/vaccinaap/wiki/Contratos-de-Operação)
+ - [Diagramas de Comunicação](https://github.com/alerrandrojanio/vaccinaap/wiki/Diagramas-de-Comunicação)
 
