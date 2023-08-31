@@ -1,4 +1,4 @@
-Welcome to the vaccinaap wiki!
+Welcome to the vaccinApp wiki!
 
 ## Equipe
 
@@ -10,14 +10,14 @@ Welcome to the vaccinaap wiki!
 
 ## Área de Negócio 
 
-Aplicativo voltado para área da saúde.
+Saúde  
 
 ## Problema a ser resolvido
 
-Possui o objetivo de diminuir as filas de esperas em hospitais, além de otimizar os serviços na área da saúde, agendando vacinas e informando as proximas em pequenos clicks.
+O problema na qual queremos resolver é a otimização de atendimentos em hospitais , clínicas , policlínicas, além da  otimização no trabalho interno, desde a pandemia notamos com mais intensidade as dificuldades em distribuição de vacinas para a população, os cuidados para diminuir os fluxos de pacientes . Nosso grande objetivo é distribuir o atendimentos desses pacientes e evitar que tenham que esperar por horas em filas para obter simples informações sobre exames, acompanhamentos de  agentes de saúdes , próximas vacinas a serem aplicadas e datas previstas, acompanhamento de pré-natal . 
 
 ## Público Alvo
-Nosso Objetivo será toda a população, desde gestantes, recém-nascidos, crianças, adultos e idosos.
+Nosso Objetivo será toda a população, desde gestantes, recém-nascidos, crianças, adultos,  idosos e servidores da área .
 
 ## Iteração 1
  - [Apresentação](https://github.com/alerrandrojanio/vaccinaap/wiki/Apresentação)
