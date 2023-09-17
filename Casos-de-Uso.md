@@ -1,5 +1,7 @@
 Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeiro exemplo se da pelo login do usuário e do posto de saúde (que seria os servidores).
 
+## Resumidos 
+
 **Caso de Uso:**  Fazer login
 
  **Ator principal:** Usuário
@@ -16,14 +18,14 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 
 **Caso de Uso:** Fazer login
 
- **Ator principal:** Posto de Saúde
+ **Ator principal:** Servidor 
 
  **Pré condições:** Estar com o aplicativo aberto, mas não estar logado no sistema
 
 **Fluxo:**
 
 * Cada posto de saúde deve receber seu login e senha únicos.
-* O tipo de logion deve ser alteardo para ‘Posto de Saúde’.
+* O tipo de logion deve ser alterado para ‘Posto de Saúde’.
 * Os dados são inseridos nos campos de login
 * Com base no login, os dados são carregados do BD, junto com as informações dos usuário que pertencem àquele Posto de Saúde.
 
@@ -41,12 +43,71 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 * Em caso do usuário confimar dos dados, será feito seu apontamento para o posto de saúde especificado, e a partir disso, o suário receberá as informação deste posto de saúde.
 * Em caso de o usuário não confirmar os dados, será aberta a tela de edição onde ele poderá escolher seu endereço atual, e a partir disso será escolhido o posto de acordo com essa informação.
 
-Após esses 3 passos citados acima o usuário e os servidores estarão com seu login e seus dados cadastrados, em seguida serão exibido as telas principais com espaços de informações de seus interesses, como datas, vacinas e exames etc. Na qual será preenchido conforme as utilizações futuras de acordo com suas necessidades ( usuário )  , já para os servidores terão acesso a mais informações, como contatos, históricos de usuários , dos postos de saúde, hospitais da cidade na qual ele presta serviço.  
+**Caso de Uso:** Confirmação dos Dados
 
-
-
-
+ **Ator principal:** Servidor 
  
+ **Pré condições:** Ter feito o primeiro login do app / ser servidor 
+
+ **Fluxo:**
+
+
+* Após o servidor fazer o primeiro login, será aberta um tela de confirmação exibindo seus dados de endereço, cartão do SUS, funções e cargos atribuídos  e seu posto de saúde.
+* Em caso do servidor confirmar dos dados, será feito seu apontamento para o posto de saúde especificado, e a partir disso, o servidor receberá as informação deste posto de saúde, e das demais demandas de outros postos na qual ele pode atuar para o desenvolvimento de suas atividades.
+* Em caso de o servidor não confirmar os dados, será aberta a tela de edição onde ele poderá escolher seu endereço atual, e a partir disso será escolhido o posto de acordo com essa informação.
+
+Após esses 4 passos citados acima o usuário e os servidores estarão com seu login e seus dados cadastrados, em seguida serão exibido as telas principais com espaços de informações de seus interesses, como datas, vacinas e exames etc. Na qual será preenchido conforme as utilizações futuras de acordo com suas necessidades ( usuário )  , já para os servidores terão acesso a mais informações, como contatos, históricos de usuários , dos postos de saúde, hospitais da cidade na qual ele presta serviço. 
+
+## Informais  
+
+**Caso de Uso:** Acesso a informações 
+
+ **Ator principal:** Usuário 
+ 
+ **Pré condições:**  Depois do login.
+
+
+ **Fluxo:**
+
+. Logo apos o usuário fazer login e ter seu cadastro com sucesso ele terá uma tela na qual ele pode adicionar interesses , acompanhar outros usuários, marcar consultas e acompanhar os processo . Suas devoluções são respostas de certas curiosidades, ou listas de esperas para consultas de interesse.
+
+**Caso de Uso:** Acesso a informações 
+
+ **Ator principal:** Servidor  
+ 
+ **Pré condições:**  Depois do login.
+
+
+ **Fluxo:**
+
+. Logo apos o servidor  fazer login e ter seu cadastro com sucesso ele terá uma tela na qual ele pode adicionar interesses , acompanhar outros usuários na qual fazem marcações de fixas ou esta no aguardo de respostas , marcar consultas e acompanhar os processo , inclusive acesso em outros setores de outras cidades para entender mais sobre as demandas e vagas . Suas devoluções são respostas de certas curiosidades, ou listas de esperas para consultas de interesse, previsões e lotações.
+
+
+**Caso de Uso:** Marcações de exames ou vacinas  
+
+ **Ator principal:** Usuário 
+ 
+ **Pré condições:**  Agendar com servidor ( enfermeiro, recepcionista).
+
+
+ **Fluxo:**
+
+Quando o usuário fizer uma marcação será mostrado em uma sobre tela  se ele deseja receber notificação sobre o agendamento, se ele marcar a notificação o app será responsável por notificar o andamento da marcação, além de mostrar possíveis alterações, horário previsto se for o caso próximas dozes de vacinas e locais de aplicação .
+
+
+**Caso de Uso:** Marcações de exames ou vacinas  
+
+ **Ator principal:** Servidor 
+ 
+ **Pré condições:** Fluxo de agendamentos 
+
+
+ **Fluxo:**
+
+Quando o servidor acessar a área de agendamentos  ele terá acesso das próximas marcações, fluxo, horários, datas, pacientes que solicitaram atendimento on-line, ou agendamento para tal dia , ele terá um ambiente na qual possa retornar mensagens para os usuários com respostas de possíveis duvidas, além de poder fazer acompanhamento a longa distancia se caso for necessário ou se for um agente de saúde por exemplo. Podendo também fazer solicitações para outros postos ou hospitais. 
+
+
+## Completos  
 
 
 
