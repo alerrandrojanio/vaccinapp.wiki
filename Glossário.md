@@ -1,23 +1,25 @@
-**Notificações:** Alertas que anunciam uma nova atividade de seu interesse  . As notificações são enviadas a você sobre uma variedade de coisas no VaccinApp. 
+## Glossário do Projeto
 
-**Tema :** Tendências visuais e estéticas no seu feed ( campanhas de vacinação, dicas caso seja mãe de primeira viagem, ações sociais ).
+**Notificações:** Alertas que anunciam uma nova atividade de seu interesse. As notificações são enviadas a você sobre uma variedade de coisas no VaccinApp. 
 
-**Perfil :** Onde esta seus dados pessoais, podendo adicionar ou remover foto, mudar dados , adicionar apelidos ).
+**Tema:** Tendências visuais e estéticas no seu feed (campanhas de vacinação, dicas caso seja mãe de primeira viagem, ações sociais).
 
-**Configuração e privacidade :** opção de mudar senha, remover contato, adicionar contato, adicionar preferências de temas , remover notificação. 
+**Perfil:** Onde esta seus dados pessoais, podendo adicionar ou remover foto, mudar dados, adicionar apelidos.
 
-**Sugestão de conteúdo :** opções de conteúdos que o usuário tenha interesse .
+**Configuração e privacidade:** Opção de mudar senha, remover contato, adicionar contato, adicionar preferências de temas, remover notificação. 
 
-**Comentário:** onde pode ser visualizado comentários feitos anteriormente ou de outros usuários 
+**Sugestão de conteúdo:** Opções de conteúdos que o usuário tenha interesse.
 
-**Ajuda :** suporte para o usuário 
+**Comentário:** Onde pode ser visualizado comentários feitos anteriormente ou de outros usuários. 
 
-**Contatos :** Lista de contatos disponíveis para aquele usuário ou para o servidor .
+**Ajuda:** Suporte para o usuário. 
 
-**Chat:** espaço para conversas de usuário para usuário , usuário e servidor , servidor para servidor 
+**Contatos:** Lista de contatos disponíveis para aquele usuário ou para o servidor.
 
-**Agendar consulta :** espaço para verificar próximas consultas e datas e horários disponíveis 
+**Chat:** Espaço para conversas de usuário para usuário, usuário e servidor, servidor para servidor. 
 
-**Vacinação :** próximas vacinas previstas , quem precisa tomar a dose , data, local , marcar hora.
+**Agendar consulta :** Espaço para verificar próximas consultas e datas e horários disponíveis.
 
-**Pre-natal :** Espaço para acompanhamento de grávidas, opções de marcar visita, data, horário, dúvidas etc.
+**Vacinação :** Próximas vacinas previstas, quem precisa tomar a dose, data, local, marcar hora.
+
+**Pre-natal:** Espaço para acompanhamento de grávidas, opções de marcar visita, data, horário, dúvidas etc.
