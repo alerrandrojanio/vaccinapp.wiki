@@ -1,4 +1,4 @@
-### Vaccinapp
+## Vaccinapp
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/alerrandrojanio/vaccinaapp/main/assets/img/vaccinaap-logo.png" width="800px">
