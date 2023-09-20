@@ -6,7 +6,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 - **Pré-Requisitos:** Ter conta no aplicativo
 - **Ator Principal:** Sistema
 - **Interessados:**
-> Usuário que deseja ver o calendário para as próximas vacinas.
+* Usuário que deseja ver o calendário para as próximas vacinas.
 - **Garantia de Sucesso:**
 
 ## Resumidos 
