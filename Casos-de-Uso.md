@@ -6,16 +6,16 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 - **Pré-Requisitos:** Ter conta no aplicativo
 - **Ator Principal:** Sistema
 - **Interessados:**
-   *  Usuário que deseja ver o calendário para as próximas vacinas.
+   *  Usuário que deseja ver o calendário para as próximas vacinas e marcar exames.
 - **Garantia de Sucesso:**
-   *  O aplicativo recebeu a informação de uma nova vacina disponível, informa que já está no posto de saúde.
+   * O aplicativo recebeu a informação de uma nova vacina disponível ou marcação de exames disponível.
 - **Fluxo Principal:**
-   * Sistema recebe atualização de novas vacinas
+   * Sistema recebe atualização de novas vacinas e marcações de novos exames.
    * O sistema manda um request ao servidor
-   * O servidor do posto de saúde contata o servidor da secretaria com o pedido de informação da vacina
-   * O servidor da secretária manda um request pedindo a informação atual da vacina
-   * O servidor da secretaria retorna a informação atualizada da vacina
-   * O sistema atualiza a informação da vacina na interface
+   * O servidor do posto de saúde contata o servidor da secretaria com o pedido de informação da vacina ou do exame
+   * O servidor da secretária manda um request pedindo a informação atual da vacina ou dos exames
+   * O servidor da secretaria retorna a informação atualizada da vacina ou dos exames
+   * O sistema atualiza a informação da vacina e dos exames na interface
 - **Fluxo Alternativo:**
    * Servidores da secretaria não recebe o request da atualização
      * Novo request é realizado
