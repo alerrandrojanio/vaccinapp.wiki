@@ -81,7 +81,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
        * A cada requerimento da localização, a posição do posto de saúde é armazenada e interligada para formar um novo local.
        * A precisão da localização é determinada pela frequência do sinal
 
-###Associar posto de saúde
+### Associar posto de saúde
 
 - **Pré-Requisitos:** O posto de saúde precisa ter o aplicativo
 - **Ator Principal:** Usuário
