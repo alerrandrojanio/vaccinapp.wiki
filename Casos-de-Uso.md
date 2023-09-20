@@ -2,7 +2,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 
 - # Casos de uso Completos 
 
-### Pegar informações
+### Pegar informações - CDU042
 - **Pré-Requisitos:** Ter conta no aplicativo
 - **Ator Principal:** Sistema
 - **Interessados:**
@@ -24,7 +24,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
    * Servidores do posto de saúde não consegue contatar servidor da secretaria
      * Operação é cancelada
 
-### Consulta de Vacina ou Marcação de Exames 
+### Consulta de Vacina ou Marcação de Exames - CDU001 
 
 - **Pré-Requisitos:** Conta no aplicativo
 - **Ator Principal:** Usuário
@@ -45,7 +45,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
     * O aplicativa não estiver disponível
        * O registro não será possível
 
-### Notificar
+### Notificar - CDU002
 
 - **Pré-Requisitos:** A data da vacina ou a marcação dos exames deve ter sido selecionada
 - **Ator Principal:** Sistema
@@ -60,7 +60,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
          * informar qual posto de saúde está tendo a vacina
          * informar outro local em que pode mostrar seus exames.
 
-### Configurar localização
+### Configurar localização - CDU003
 
 - **Pré-Requisitos:** Local precisa ter sido adicionado
 - **Ator Principal:** Usuário
@@ -81,7 +81,7 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
        * A cada requerimento da localização, a posição do posto de saúde é armazenada e interligada para formar um novo local.
        * A precisão da localização é determinada pela frequência do sinal
 
-### Associar posto de saúde
+### Associar posto de saúde - CDU004
 
 - **Pré-Requisitos:** O posto de saúde precisa ter o aplicativo
 - **Ator Principal:** Usuário
