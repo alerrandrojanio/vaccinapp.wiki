@@ -1,4 +1,4 @@
-**Em relação ao projeto**
+### Em relação ao projeto
 
 * Risco de segurança cibernética com o crescimento da digitalização dos serviços de saúde.
 * Risco com a privacidade e a coleta de informações pessoais dos usuários, como os dados pessoais, dados médicos e informações de contatos.
@@ -6,13 +6,13 @@
 * Insatisfação do cliente com o funcionamento da plataforma.
 * Problemas com as datas da vacinas
 
-**Em relação ao negócio**
+### Em relação ao negócio
 
 * Risco de conformidade regulatória com a plataforma que  deve sempre cumprir com as leis e regulamentações aplicáveis às empresas de saúde (LGPD).
 * Concorrência com outras empresas no mercado da saúde, que é altamente competitivo.
 * Serviços semelhantes a outras empresas.
 
-**Riscos Técnicos**
+### Riscos Técnicos
 
 * Interrupções no serviço devido a problemas técnicos.
 * Manutenção programada ou outros serviços imprevistos, podem afetar negativamente a experiência do usuário e a reputação da empresa.
