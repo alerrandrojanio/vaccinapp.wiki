@@ -96,27 +96,27 @@
 
 - # Casos de uso Informais 
  
-Acesso a informações - CDU005 
+### Acesso a informações - CDU005 
 
 Certas vezes, a pessoa que deseja receber informações de certos assuntos é normal que ela procure pessoas especificas que possam está lhe fornecendo essas informações , no nosso app tem essa possibilidade, basta que ela procure por o profissional que está cadastrado no App para tal ação, ou seja , enfermeiros, médicos ,agentes de saúde etc. Logo apos o usuário fazer login e ter seu cadastro com sucesso ele terá uma tela na qual ele pode adicionar interesses , acompanhar outros usuários, marcar consultas e acompanhar os processo . Suas devoluções são respostas de certas curiosidades, ou listas de esperas para consultas de interesse.
 
 
-Configurar Localização   - CDU006 
+### Configurar Localização   - CDU006 
 
 Para que o usuário possa fazer solicitação de uma marcação de atendimento ele necessita fornecer sua localização para que o sistema possa lhe repassar um posto mais perto ou com menos marcações para aquele dia que ele solicitou , assim evitando muitos atendimentos para um local , logo é retornado para o usuário que fez aquela solicitação a confirmação do local e data .
 
-Informações de Cadastro especial  - CDU007 
+### Informações de Cadastro especial  - CDU007 
 
 Caso seja cadastrado no sistema um usuário menor de idade , o responsável legal por aquele usuário que está sendo cadastrado necessita também fornecer seus dados pessoais , além dele estar presente nos dias do atendimentos solicitado, casos como esses são vistos para recém nascidos, crianças ou até mesmo idosos que necessitam de um acompanhamento especial, na qual é bem mais comum ser acompanhado de seus responsáveis. 
 
-Calendário de Consultas - CDU008 
+### Calendário de Consultas - CDU008 
 
 É disponibilizado para os usuários um calendário mensal , na qual ele possa verificar datas importantes de seus interesses, médicos que estarão atendendo em certas datas, como também servidores de outras localidades possam ter certas estimativas de como será o fluxo de atendimentos e datas importantes naquele posto , UPA, ou hospital. 
 
 
 - # Casos de uso Resumidos 
 
-Referentes ao Login - CDU009
+### Referentes ao Login - CDU009
 
  1- O tipo de login deve ser alterado para ‘Usuário’.
 
@@ -126,7 +126,7 @@ Referentes ao Login - CDU009
 
  4- Com base no CPF sabe-se se é o primeiro login ou não do usuário, se for o primeiro a conta é criada no BD do app, se não o login é feito e os dados já existentes são carregados.
 
-Servidores e cadastros - CDU0010
+### Servidores e cadastros - CDU0010
 
 1- Cada posto de saúde deve receber seu login e senha únicos.
 
@@ -137,7 +137,7 @@ Servidores e cadastros - CDU0010
 4- Com base no login, os dados são carregados do BD, junto com as informações dos usuário que pertencem àquele Posto de Saúde.
 
 
-Confirmação dos Dados- CDU0011
+### Confirmação dos Dados- CDU0011
 
 1- Após o usuário fazer o primeiro login, será aberta um tela de confirmação exibindo seus dados de endereço, cartão do SUS e seu posto de saúde.
 
