@@ -12,16 +12,15 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 - **Fluxo Principal:**
    * Sistema recebe atualização de novas vacinas e marcações de novos exames.
    * O sistema manda um request ao servidor
-   * O servidor do posto de saúde contata o servidor da secretaria com o pedido de informação da vacina ou do exame
-   * O servidor da secretária manda um request pedindo a informação atual da vacina ou dos exames
-   * O servidor da secretaria retorna a informação atualizada da vacina ou dos exames
+   * O servidor do posto de saúde é contatado com o pedido de informação da vacina ou dos exames
+   * O servidor do posto de sauúde retorna a informação atualizada da vacina ou dos exames
    * O sistema atualiza a informação da vacina e dos exames na interface
 - **Fluxo Alternativo:**
-   * Servidores da secretaria não recebe o request da atualização
+   * Servidores do posto de saúde não recebe o request da atualização
      * Novo request é realizado
-   * Servidores da secretaria não consegue acessar a informação
+   * Servidores do posto de saúde não consegue acessar a informação
      * Novo request é realizado
-   * Servidores do posto de saúde não consegue contatar servidor da secretaria
+   * Servidores do posto de saúde não consegue ser contatado
      * Operação é cancelada
 
 ### Consulta de Vacina ou Marcação de Exames - CDU001 
