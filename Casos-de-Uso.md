@@ -24,26 +24,77 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
    * Servidores do posto de saúde não consegue contatar servidor da secretaria
      * Operação é cancelada
 
-### Adicionado Vacina
+### Consulta de Vacina ou Marcação de Exames 
 
 - **Pré-Requisitos:** Conta no aplicativo
 - **Ator Principal:** Usuário
 - **Interessados:**
-     * Usuário que deseja ver a data da sua vacinação
-- **Garantia de Sucesso:** A vacina está registrada no aplicativo
+     * Usuário que deseja ver de vacinação ou marcar exames
+- **Garantia de Sucesso:** A vacina está registrada no aplicativo e datas disponíveis para exames
 - **Fluxo Principal:**
-     * O usuário vai selecionar a data prevista para sua vacina
+     * O usuário vai selecionar o dia prevista para sua vacina ou data prevista para marcar seu exame
      * A data será armazenada e criptografada, junto com as outras informações.
      * O usuário deve marcar a data e dar um nome
-     * O aplicativo deve verificar a disponibilidade do número de vacinas para aquele dia.
+     * O aplicativo deve verificar a disponibilidade do número de vacinas para aquele dia, e números de exames que podem ser marcados.
      * A data será adicionado
 - **Fluxo Alternativo:**
-     * Usuário esqueceu de selecionar uma data
-        * Uma mensagem informará que a marcação da data não foi feita
-     * Usuário esqueceu de colocar seu nome
+     * Usuário esqueceu de selecionar uma data ou marcar o exame
+        * Uma mensagem informará que a marcação da data não foi feita ou nenhum exame foi adicionado.
+     * Usuário esqueceu de colocar seu nome ou dados para marcar os exames
         * O registro da vacina não será possível
     * O aplicativa não estiver disponível
        * O registro não será possível
+
+### Notificar
+
+- **Pré-Requisitos:** A data da vacina ou a marcação dos exames deve ter sido selecionada
+- **Ator Principal:** Sistema
+- **Interessados:**
+     * Usuário deseja receber informações da sua vacinação ou exames sem ter que entrar no aplicativo.
+- **Garantia de Sucesso:**  O aplicativo enviará informações de acordo com as datas selecionados.
+- **Fluxo Principal:**
+     * O aplicativo notifica que o dia já está próximo
+         * informar quanto falta para chegar
+         * informar também o local atual da vacina ou local onde serão feitos os exames.
+     * O vacina não se encontra mais disponível no seu posto ou médico não poder comparecer no dia dos exames
+         * informar qual posto de saúde está tendo a vacina
+         * informar outro local em que pode mostrar seus exames.
+
+### Configurar localização
+
+- **Pré-Requisitos:** Local precisa ter sido adicionado
+- **Ator Principal:** Usuário
+- **Interessados:**
+     * Usuário quer mudar o local da sua vacina ou local da marcação dos seus exames
+- **Garantia de Sucesso:**  O aplicativo passará a obedecer suas novas configurações
+- **Fluxo Principal:**
+     * Opção de área restrita
+       * O usuário deve pré-definir uma área no qual o dia pode se mover.
+       * Se o dia for cancelado, o usuário é notificado
+     * Opção do posto de saúde pré-definido
+       * O usuário deve marcar um local pelo qual ele vai tomar sua vacina ou marcação do seus exames.
+       * Se for cancelado, o usuário será notificado
+     * Opção de distância
+       * O usuário deve determinar uma distância limite de um local fixo ou de si mesmo
+       * Se a vacina não tiver no seu posto de saúde, será mostrado outro posto de saúde com uma distância mais próxima e o usuário será notificado
+     * Armazenar localização
+       * A cada requerimento da localização, a posição do posto de saúde é armazenada e interligada para formar um novo local.
+       * A precisão da localização é determinada pela frequência do sinal
+
+###Associar posto de saúde
+
+- **Pré-Requisitos:** O posto de saúde precisa ter o aplicativo
+- **Ator Principal:** Usuário
+- **Interessados:** 
+     * Usuário quer ter maiores informações da sua vacina e do seus exames
+     * Secretaria deseja oferecer maior suporte em relação a vacinação e marcação de exames
+- **Garantia de Sucesso:**  A comunicação entre o usuário e o posto foi estabelecida e agora podem se comunicar
+- **Fluxo Principal:**
+     * O usuário manda uma solicitação de comunicação para o nick do posto de saúde
+     * O posto de saúde aceita a solicitação
+- **Fluxo Alternativo:**
+     * O posto de saúde recusou a solicitação
+     * Problema do posto de saúde com o aplicativo
 
 ## Resumidos 
 
