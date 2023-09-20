@@ -6,8 +6,44 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 - **Pré-Requisitos:** Ter conta no aplicativo
 - **Ator Principal:** Sistema
 - **Interessados:**
-* Usuário que deseja ver o calendário para as próximas vacinas.
+   *  Usuário que deseja ver o calendário para as próximas vacinas.
 - **Garantia de Sucesso:**
+   *  O aplicativo recebeu a informação de uma nova vacina disponível, informa que já está no posto de saúde.
+- **Fluxo Principal:**
+   * Sistema recebe atualização de novas vacinas
+   * O sistema manda um request ao servidor
+   * O servidor do posto de saúde contata o servidor da secretaria com o pedido de informação da vacina
+   * O servidor da secretária manda um request pedindo a informação atual da vacina
+   * O servidor da secretaria retorna a informação atualizada da vacina
+   * O sistema atualiza a informação da vacina na interface
+- **Fluxo Alternativo:**
+   * Servidores da secretaria não recebe o request da atualização
+     * Novo request é realizado
+   * Servidores da secretaria não consegue acessar a informação
+     * Novo request é realizado
+   * Servidores do posto de saúde não consegue contatar servidor da secretaria
+     * Operação é cancelada
+
+### Adicionado Vacina
+
+- **Pré-Requisitos:** Conta no aplicativo
+- **Ator Principal:** Usuário
+- **Interessados:**
+     * Usuário que deseja ver a data da sua vacinação
+- **Garantia de Sucesso:** A vacina está registrada no aplicativo
+- **Fluxo Principal:**
+     * O usuário vai selecionar a data prevista para sua vacina
+     * A data será armazenada e criptografada, junto com as outras informações.
+     * O usuário deve marcar a data e dar um nome
+     * O aplicativo deve verificar a disponibilidade do número de vacinas para aquele dia.
+     * A data será adicionado
+- **Fluxo Alternativo:**
+     * Usuário esqueceu de selecionar uma data
+        * Uma mensagem informará que a marcação da data não foi feita
+     * Usuário esqueceu de colocar seu nome
+        * O registro da vacina não será possível
+    * O aplicativa não estiver disponível
+       * O registro não será possível
 
 ## Resumidos 
 
