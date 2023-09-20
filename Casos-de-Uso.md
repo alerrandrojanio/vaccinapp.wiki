@@ -1,5 +1,14 @@
 Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeiro exemplo se da pelo login do usuário e do posto de saúde (que seria os servidores).
 
+## Completos 
+
+### Pegar informações
+- **Pré-Requisitos:** Ter conta no aplicativo
+- **Ator Principal:** Sistema
+- **Interessados:**
+> Usuário que deseja ver o calendário para as próximas vacinas.
+- **Garantia de Sucesso:**
+
 ## Resumidos 
 
 ### Caso de Uso: Fazer login
@@ -112,8 +121,6 @@ Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeir
 
 1- Quando o servidor acessar a área de agendamentos  ele terá acesso das próximas marcações, fluxo, horários, datas, pacientes que solicitaram atendimento on-line, ou agendamento para tal dia , ele terá um ambiente na qual possa retornar mensagens para os usuários com respostas de possíveis duvidas, além de poder fazer acompanhamento a longa distancia se caso for necessário ou se for um agente de saúde por exemplo. Podendo também fazer solicitações para outros postos ou hospitais. 
 
-
-## Completos  
 
 
 
