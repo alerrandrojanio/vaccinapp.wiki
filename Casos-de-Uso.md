@@ -1,6 +1,6 @@
 Nossos Casos de uso são inicialmente divididos em etapas simples, nosso primeiro exemplo se da pelo login do usuário e do posto de saúde (que seria os servidores).
 
-- ## Casos de uso Completos 
+- # Casos de uso Completos 
 
 ### Pegar informações
 - **Pré-Requisitos:** Ter conta no aplicativo
