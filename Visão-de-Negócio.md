@@ -3,6 +3,6 @@ Nossa visão de negócio é voltado para área da saúde, com o objetivo de obte
 **Dentre os serviços do nosso App  estão previstos notificações para o usuário  caso alguns incidentes ocorram tais como:**
 
 * O medico de certa consulta teve um imprevisto , será notificado caso seja necessário remarcação .
-* Certa dozes de vacinas não tenha quantidade suficiente.
+* Certa doses de vacinas não tenha quantidade suficiente.
 * Alguma visita de urgência.
 * Alguma perda de dado ou necessidade de atualização . 
