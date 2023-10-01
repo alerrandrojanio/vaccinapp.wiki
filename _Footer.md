@@ -1,0 +1,12 @@
+|            Categorias              |  Classes de domínio candidatas   |
+|:-------:|:-------------:|
+|  Serviços de Saúde | Qual serviço está sendo ofertado  |
+| Calendário | Informações relacionados a datas de vacinas ou dias disponíveis para consultas  |
+| Exames | Área na qual pode se verificar o resultado ou o pedido de certo exame |
+| Localidade  | Local mais próximo de acordo com o endereço fornecido pelo usuário | 
+| Papel de pessoas ou organizações relacionadas no caso de uso | Usuários, servidores e Sistema  | 
+| Sistema colaborativo |  Sistema disponibilizado pelo governo (GOV). |
+| Usabilidade | Acessibilidade digital para pessoas com deficiência auditiva, informações simples e de simples acesso | 
+| Agendar consulta | Serviços de Saúde/Calendário | 
+| Descrições de coisas  |  Informações, Locais, Serviços | 
+| Horários, documentos de quias   | Horário de Serviço | 
