@@ -9,6 +9,7 @@
 | Papel de pessoas ou organizações relacionadas no caso de uso | Usuários, servidores e Sistema  | 
 | Sistema colaborativo |  Sistema disponibilizado pelo governo (GOV). |
 | Usabilidade | Acessibilidade digital para pessoas com deficiência auditiva, informações simples e de simples acesso | 
+| Notificação | Notificar o usuário de acordo com sua necessidade | 
 | Agendar consulta | Serviços de Saúde/Calendário | 
 | Descrições de coisas  |  Informações, Locais, Serviços | 
 | Horários, documentos de quias   | Horário de Serviço | 
