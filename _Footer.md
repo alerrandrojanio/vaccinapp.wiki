@@ -1,3 +1,5 @@
+#### Lista de Categorias
+
 |            Categorias              |  Classes de domínio candidatas   |
 |:-------:|:-------------:|
 |  Serviços de Saúde | Qual serviço está sendo ofertado  |
@@ -11,3 +13,8 @@
 | Descrições de coisas  |  Informações, Locais, Serviços | 
 | Horários, documentos de quias   | Horário de Serviço | 
 | Funcionalidade    | Notificações push para lembrar os usuários sobre consultas médicas, datas de vacinação e outros eventos importantes de saúde| 
+
+#### Modelo de Domínio
+
+
+
