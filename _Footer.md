@@ -1,6 +1,6 @@
 #### Lista de Categorias
 
-|            Categorias              |  Classes de domínio candidatas   |
+|            Categorias              |  Exemplo |
 |:-------:|:-------------:|
 |  Serviços de Saúde | Qual serviço está sendo ofertado  |
 | Calendário | Informações relacionados a datas de vacinas ou dias disponíveis para consultas  |
