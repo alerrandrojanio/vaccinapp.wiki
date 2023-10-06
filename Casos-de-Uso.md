@@ -155,7 +155,7 @@ Caso seja cadastrado no sistema um usuário menor de idade , o responsável lega
 3- Em caso de o servidor não confirmar os dados, será aberta a tela de edição onde ele poderá escolher seu endereço atual, e a partir disso será escolhido o posto de acordo com essa informação.
 
 4- Após esses 3 passos citados acima o usuário e os servidores estarão com seu login e seus dados cadastrados, em seguida serão exibido as telas principais com espaços de informações de seus interesses, como datas, vacinas e exames etc. Na qual será preenchido conforme as utilizações futuras de acordo com suas necessidades ( usuário )  , já para os servidores terão acesso a mais informações, como contatos, históricos de usuários , dos postos de saúde, hospitais da cidade na qual ele presta serviço. 
-- # Telas
+- # Telas do Aplicativo
 ![Tela-de-login](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/3343301e-78d8-4dc3-b2f4-a23ae8439e9c)
 ![Tela-inicial](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/4dfa6311-f3ea-4ed1-b039-f494b3e1382c)
 ![Tela-vacinas](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/c55d8876-2258-446b-9c22-7b050657cdb7)
