@@ -19,3 +19,8 @@
 
 #### Modelo de Domínio
 
+
+
+
+#### Diagrama de Sequência 
+
