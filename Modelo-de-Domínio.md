@@ -18,6 +18,7 @@
 | Funcionalidade    | Notificações push para lembrar os usuários sobre consultas médicas, datas de vacinação e outros eventos importantes de saúde| 
 
 #### Modelo de Domínio
+![modelo-de-dominio](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/dc9ad01d-cc10-4c1d-a1ff-a0f4b1f9ab07)
 
 
 
