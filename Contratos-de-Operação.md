@@ -25,7 +25,7 @@ __________________________________________________________________________
 
 **REFERÊNCIA CRUZADA:** Calendário de Consultas - CDU008
 
-** PRÉ-CONDIÇÕES:**
+ **PRÉ-CONDIÇÕES:**
 
 * A data pode ser adicionado pelo servidor
 
