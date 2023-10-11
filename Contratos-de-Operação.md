@@ -39,9 +39,9 @@ __________________________________________________________________________
 
 ___________________________________________________________________________________________________-
 
-** OPERAÇÃO:** Determinar Localidade
+ **OPERAÇÃO: ** Determinar Localidade
 
-** REFERÊNCIA CRUZADA:**  Configurar localização - CDU003
+**REFERÊNCIA CRUZADA:**  Configurar localização - CDU003
 
 **PRÉ-CONDIÇÕES:**
 
