@@ -7,7 +7,7 @@
 **PÓS-CONDIÇÕES:** Nome do usuário  cadastrado (criação)
 ______________________________________________________________
 
-**Operação: ** Consulta de Vacina ou Marcação de Exames
+**Operação:** Consulta de Vacina ou Marcação de Exames
 
  **REFERÊNCIA CRUZADA:** Associar posto de saúde - CDU004
 
@@ -39,7 +39,9 @@ __________________________________________________________________________
 
 ___________________________________________________________________________________________________-
 
- **OPERAÇÃO: ** Determinar Localidade
+
+
+**OPERAÇÃO:** Localizações
 
 **REFERÊNCIA CRUZADA:**  Configurar localização - CDU003
 
