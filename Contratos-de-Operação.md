@@ -7,7 +7,7 @@
 **PÓS-CONDIÇÕES:** Nome do usuário  cadastrado (criação)
 ______________________________________________________________
 
-  **OPERAÇÃO:** Consulta de Vacina ou Marcação de Exames
+ **OPERAÇÃO:**  Consulta de Vacina ou Marcação de Exames
 
  **REFERÊNCIA CRUZADA:** Associar posto de saúde - CDU004
 
