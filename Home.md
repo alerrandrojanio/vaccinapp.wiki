@@ -1,4 +1,4 @@
-Welcome to the vaccinApp wiki!
+VaccinApp é um aplicativo que visa oferecer de forma simples serviços relacionados a otimização de atendimentos em hospitais , clínicas , policlínicas, em pequenos clicks.
 
 
 ## Equipe
