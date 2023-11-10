@@ -1,4 +1,4 @@
-## Diagramas de Interação
+## Diagramas de Interação/ comunicação
 
 #### Adicionar usuário - CDU0011
 ![adcionar-usuario](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/50d542dc-1d0a-4b3e-9e34-676f2107243e)
