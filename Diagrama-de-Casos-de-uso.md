@@ -7,7 +7,8 @@
 
 
 ### Casos de uso Informais
-![Casos-uso-informais](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/ab369649-5421-4541-9907-27cc85a580dc)
+![Caso-uso-informaç](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/0919b91a-abb3-4c6e-8b13-de8a82674fbe)
+
 
 
 
