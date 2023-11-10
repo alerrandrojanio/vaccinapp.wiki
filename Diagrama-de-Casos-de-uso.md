@@ -1,5 +1,6 @@
 ### Casos de uso Completos 
-![Casos-uso-completos](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/68934595-d007-4207-964a-bd987733114e)
+![Caso-uso-completos](https://github.com/alerrandrojanio/vaccinapp/assets/35842223/81105558-a723-42a2-b29a-ad87be9aeb87)
+
 
 
 
